@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ziadm3260-create.github.io/naggar-alkharj/sitemap.xml
