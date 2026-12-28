@@ -456,7 +456,8 @@ textarea {
   padding: 4px 0 0;
 }
 
-.profile-caption h3 {
+.profile-caption h3,
+.profile-caption-title {
   margin: 0;
   width: 100%;
   white-space: nowrap;
@@ -748,7 +749,8 @@ textarea {
   gap: 8px;
 }
 
-.lightbox-caption h3 {
+.lightbox-caption h3,
+.lightbox-title {
   margin: 0;
   font-size: 1.25rem;
   font-weight: 800;
